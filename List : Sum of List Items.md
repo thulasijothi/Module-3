@@ -9,12 +9,13 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
+```py
 items=[14,16,18,22]
 sum=0
 for i in items:
     sum+=i
 print(sum)
-
+```
 ## Output
 ![image](https://github.com/user-attachments/assets/31318983-f25b-46f4-a2f2-f71103db9749)
 
